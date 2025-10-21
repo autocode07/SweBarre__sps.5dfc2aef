@@ -37,9 +37,6 @@ def save(key, filename, data):
         print(f"Error: Must have list as data source to save cache", file=sys.stderr)
         sys.exit(1)
 
-    if Path(filename).is_file():
-        cache_data = load(filename)
-
     cache_data[key] = data
 
     try:
