@@ -74,7 +74,7 @@ def load(filename):
 
     try:
         with open(filename, "r") as f:
-            data = json.load(f)
+            pass
     except PermissionError as err:
         print(f"Error: {err}", file=sys.stderr)
         sys.exit(13)
